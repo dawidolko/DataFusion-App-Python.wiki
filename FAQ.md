@@ -12,7 +12,7 @@ No. That domain serves a static GitHub Pages page built from the README. DataFus
 
 FreeSimpleGUI needs Tkinter. Install your platform's Tk package (for example `python3-tk` on Debian or Ubuntu) or use a Python build that includes it.
 
-### The README says Adult has 48,842 rows, but the app shows fewer.
+### Adult has 48,842 rows. Why does the app show fewer?
 
 48,842 is the UCI total for `adult.data` plus `adult.test`. The app loads only `adult.data` (32,561 rows).
 
