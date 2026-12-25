@@ -27,6 +27,8 @@ The file has three parts:
 2. **Layout**: five `sg.Tab` layouts in one `sg.TabGroup`, 1200x800 window.
 3. **Event loop**: reads window events and calls the data functions on the global `df`. `original_df` holds the loaded data for **Restore Original Data**.
 
+![Missing values, duplicates and encoding controls](https://raw.githubusercontent.com/dawidolko/DataFusion-App-Python/main/src/assets/data_cleaning_transformation.png)
+
 ## Data flow
 
 ```mermaid
